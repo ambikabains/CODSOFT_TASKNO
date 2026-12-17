@@ -88,6 +88,14 @@ sudo python3 packet_analyzer.py -c 30 -f "tcp or udp"
 ```
 
 ## Sample output
+<img width="1920" height="1015" alt="Screenshot (116)" src="https://github.com/user-attachments/assets/c15aaba4-8672-4c33-86b2-dd358386b566" />
+<img width="1920" height="848" alt="Screenshot (117)" src="https://github.com/user-attachments/assets/e6ba03bf-3ed8-49a3-b1f6-feab4d864947" />
+<img width="1920" height="914" alt="Screenshot (118)" src="https://github.com/user-attachments/assets/5137fc26-9b8b-4242-bc57-53ecf91a876e" />
+<img width="1920" height="914" alt="Screenshot (119)" src="https://github.com/user-attachments/assets/5be8706e-6235-4af9-8239-ad8cd1a8509f" />
+<img width="1920" height="916" alt="Screenshot (120)" src="https://github.com/user-attachments/assets/f0b525e0-2e1d-4f37-bf7e-7bfb6c7a799d" />
+<img width="1920" height="916" alt="Screenshot (121)" src="https://github.com/user-attachments/assets/9a71d9e9-9dde-48da-96e7-3c3aded7807c" />
+<img width="1920" height="1020" alt="Screenshot (122)" src="https://github.com/user-attachments/assets/2b85ac32-f22a-4dce-b902-b0708b5ef7a3" />
+
 
 
 ## Requirements
