@@ -1,0 +1,11 @@
+Check                                         Vulnerable app   Fixed app
+--------------------------------------------------------------------------------
+SQL injection - login bypass (admin'--)       EXPLOITED        BLOCKED
+Reflected XSS in /search                      EXPLOITED        BLOCKED
+IDOR - read admin's note (/note/1)            EXPLOITED        BLOCKED
+Path traversal (/download?name=../app.py)     EXPLOITED        BLOCKED
+OS command injection (/ping)                  EXPLOITED        BLOCKED
+Forged 'role=admin' cookie -> /admin          EXPLOITED        BLOCKED
+Unrestricted upload (shell.php)               EXPLOITED        BLOCKED
+CSRF - POST without token                     EXPLOITED        BLOCKED
+Password hashing (MD5 vs salted)              EXPLOITED        BLOCKED
